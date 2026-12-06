@@ -94,7 +94,7 @@ DATA_CHIP = [
     # (label, path-or-None, fallback-bytes, note)
 
     # --- Hardware sprites & copper lists (copperlists.asm) ---
-    ("HUD Hardware Sprites",     None,                                                  1_612, "SpriteLives, SpriteFriends, SpriteOxygen, SpriteBubble, SpriteOxygenKit"),
+    ("HUD Hardware Sprites",     None,                                                  1_988, "SPR0-SPR7: Lives, Radar, OxygenKit, Friends, Oxygen, LeverTimer, Bubble, Popups"),
     ("Copper lists bytecode",    None,                                                  7_088, "cpGame, cpLoading, cpLevelComplete, cpTitle, cpGameComplete, cpGameOver, cpFlash"),
     ("FontData",                 "assets/font/font.bin",                                  768, "8x8 font glyphs"),
 
@@ -137,6 +137,7 @@ DATA_CHIP = [
 
 LEVEL_SCREEN_SIZE      = 81_920    # 512 lines x 160 bytes (32-row ring buffer: 16 primary + 16 mirror rows)
 PLAYER_BOB_TOTAL_BYTES = 9_216     # 24 frames x 384 bytes
+ENTITY_ROW_STRIDE      = 512       # 4 frames x 16x16 x 4 planes
 
 MEM_CHIP_BSS = [
     ("NullSprite",          8,                      "2 longwords (hardware sprite terminator)"),
@@ -145,6 +146,8 @@ MEM_CHIP_BSS = [
     ("PlayerLeftRaw",       PLAYER_BOB_TOTAL_BYTES, "boot-generated flipped player frames"),
     ("PlayerLeftMsk",       PLAYER_BOB_TOTAL_BYTES, "boot-generated flipped player masks"),
     ("PlayerLeftWhiteRaw",  PLAYER_BOB_TOTAL_BYTES, "boot-generated flipped player white silhouettes"),
+    ("EnemyLeftRaw/Msk/Wht", ENTITY_ROW_STRIDE * 3, "boot-generated flipped hedgehog frames, mask & white flash (3 x 512 B)"),
+    ("FriendLeftRaw/Msk",   ENTITY_ROW_STRIDE * 2,  "boot-generated flipped duckling frames & mask (2 x 512 B)"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -155,8 +158,11 @@ DATA_FAST = [
     ("Quadratic table",          "assets/data/quadratic.bin",                            4_096, "precomputed fall ease table"),
     ("Sinus table",              "assets/data/sin.bin",                                  4_096, "precomputed sine table"),
     ("PlayerPal",                "assets/graphics/player/player.pal",                     64, "HUD & bubble sprite palette"),
-    ("CopperSkyTable",           "assets/graphics/copper/copper_sky.bin",                1_024, "copper sky gradient lines"),
-    ("Level 1-6 definitions",    None,                                                  25_542, "6 TMX tilemaps, patrol paths, entity metadata"),
+    ("CopperSkyOrchard",         "assets/graphics/copper/copper_sky.bin",                1_024, "copper sky gradient (Orchard / classic)"),
+    ("CopperSkyFoundry",         "assets/graphics/copper/copper_sky_foundry.bin",        1_024, "copper sky gradient (Smelter Shaft)"),
+    ("CopperSkyCistern",         "assets/graphics/copper/copper_sky_cistern.bin",        1_024, "copper sky gradient (Sluice Catacombs)"),
+    ("CopperSkyZiggurat",        "assets/graphics/copper/copper_sky_ziggurat.bin",       1_024, "copper sky gradient (Grand Floodgate)"),
+    ("Level 1-10 definitions",   None,                                                  65_206, "10 TMX tilemaps, patrol paths, triggers/bridges, entity metadata"),
     ("Michroma font",            None,                                                  13_928, "Michroma proportional placard font & character maps"),
     ("LoadingPal",               "assets/graphics/title/loadingscreen.pal",                       64, "ZX loading screen palette"),
     ("LoadingRawZ (ZX0)",        "assets/graphics/title/loadingscreen.zx0",                    19_634, "compressed ZX loading screen"),
@@ -185,9 +191,9 @@ DATA_FAST = [
 
 MEM_FAST = [
     ("Module Fast BSS (VHS/Sky)",  4_222,  "VHS rewind backup buffers, SkyFadeBuf & module state"),
-    ("Variables",                 10_842,  "Variables_Sizeof global state block (a5)"),
+    ("Variables",                 11_014,  "Variables_Sizeof global state block (a5)"),
     ("Keys",                         256,  "256 scan-codes keyboard buffer"),
-    ("SnapshotBuffer",            37_536,  "Undo rewind snapshot ring buffer (16 x 2,346 B)"),
+    ("SnapshotBuffer",            39_808,  "Undo rewind snapshot ring buffer (16 x 2,488 B)"),
     ("GameStack",                  4_096,  "dedicated game stack"),
 ]
 
