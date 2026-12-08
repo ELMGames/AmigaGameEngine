@@ -1,18 +1,22 @@
 # AMIGA Game Engine
 
 <p align="center">
-  <a href="https://www.amazon.com/s?k=Building+an+Amiga+Game+Engine" target="_blank">
+  <a href="https://www.amazon.com/dp/B0HTVWHN5J" target="_blank">
     <img src="docs/book_cover.jpg" alt="Building an Amiga Game Engine Book Cover" width="300">
   </a>
   <br><br>
   <strong>Official companion repository for the engineering guide:</strong><br>
-  <a href="https://www.amazon.com/s?k=Building+an+Amiga+Game+Engine" target="_blank">
+  <a href="https://www.amazon.com/dp/B0HTVWHN5J" target="_blank">
     <strong>Building an AMIGA Game Engine: A Developer's Guide to Amiga 68000 Assembly</strong>
   </a>
   <br>
-  <em>Published via Amazon KDP — available worldwide as a full-colour paperback, a black-and-white hardcover and a Kindle ebook</em>
+  <em>545 pages · 36 chapters · 9 appendices · 65 original architecture &amp; timing diagrams</em><br>
+  <em>Available worldwide as a Full Colour Paperback, Black &amp; White Hardcover, and Kindle eBook</em>
   <br><br>
-  <a href="https://www.amazon.com/s?k=Building+an+Amiga+Game+Engine">
+  <a href="https://www.elmgames.com/AMIGA" target="_blank">
+    <img src="https://img.shields.io/badge/47--Page%20Preview-Read%20PDF-0088cc?style=for-the-badge" alt="Read 47-Page Preview PDF">
+  </a>
+  <a href="https://www.amazon.com/dp/B0HTVWHN5J" target="_blank">
     <img src="https://img.shields.io/badge/Amazon%20KDP-Order%20the%20Book-orange?style=for-the-badge&logo=amazon" alt="Order on Amazon">
   </a>
   <a href="https://github.com/ELMGames/AmigaGameEngine/pulls">
@@ -21,6 +25,19 @@
   <a href="https://github.com/ELMGames/AmigaGameEngine/issues">
     <img src="https://img.shields.io/badge/Issues-Bugs%20%26%20Suggestions-blue?style=for-the-badge" alt="Issues">
   </a>
+  <br><br>
+  <strong>Buy on Amazon:</strong>
+  <a href="https://www.amazon.com/dp/B0HTVWHN5J" target="_blank">US</a> ·
+  <a href="https://www.amazon.co.uk/dp/B0HTVWHN5J" target="_blank">UK</a> ·
+  <a href="https://www.amazon.de/dp/B0HTVWHN5J" target="_blank">DE</a> ·
+  <a href="https://www.amazon.se/dp/B0HTVWHN5J" target="_blank">SE (Print)</a> ·
+  <a href="https://www.amazon.fr/dp/B0HTVWHN5J" target="_blank">FR</a> ·
+  <a href="https://www.amazon.nl/dp/B0HTVWHN5J" target="_blank">NL</a> ·
+  <a href="https://www.amazon.pl/dp/B0HTVWHN5J" target="_blank">PL (Print)</a> ·
+  <a href="https://www.amazon.ca/dp/B0HTVWHN5J" target="_blank">CA</a> ·
+  <a href="https://www.amazon.com.au/dp/B0HTMG4RQN" target="_blank">AU (Kindle/Hardcover)</a>
+  <br>
+  <sub>Nordic Kindle &amp; Australian colour-paperback buyers can order via Amazon.com · Print to Norway via DE / UK / US</sub>
 </p>
 
 ---
@@ -31,7 +48,8 @@
 > 
 > * **The Custom Chips:** Step-by-step breakdown of Agnus (DMA & Blitter), Denise (display windows & sprites), and Paula (4-channel stereo audio & CIA timers).
 > * **Engine Patterns:** Bare-metal OS takeover, pinned `a5` registers, computed-goto state dispatch, beam-racing frame models, and Elias Gamma ZX0 asset decompression.
-> * **Available on Amazon KDP:** Order your copy on Amazon ([Search on Amazon](https://www.amazon.com/s?k=Building+an+Amiga+Game+Engine)) to follow the guide, with its timing diagrams, register maps and chapter-by-chapter walkthroughs of the engine.
+> * **47-Page Technical Preview PDF:** Read the full Table of Contents, Chapters 10 & 21, and Appendix C free at [elmgames.com/AMIGA](https://www.elmgames.com/AMIGA).
+> * **Available Worldwide on Amazon:** [US](https://www.amazon.com/dp/B0HTVWHN5J) · [UK](https://www.amazon.co.uk/dp/B0HTVWHN5J) · [DE](https://www.amazon.de/dp/B0HTVWHN5J) · [SE (Print)](https://www.amazon.se/dp/B0HTVWHN5J) · [FR](https://www.amazon.fr/dp/B0HTVWHN5J) · [NL](https://www.amazon.nl/dp/B0HTVWHN5J) · [PL (Print)](https://www.amazon.pl/dp/B0HTVWHN5J) · [CA](https://www.amazon.ca/dp/B0HTVWHN5J) · [AU (Kindle/Hardcover)](https://www.amazon.com.au/dp/B0HTMG4RQN) — available as a **Full Colour Paperback** (recommended for the 65 colour diagrams & syntax-highlighted 68000 listings), **Black & White Hardcover**, and **Kindle eBook**.
 
 > [!TIP]
 > ### 🛠️ Community Contributions, Suggestions, & Bug Reports Welcome
